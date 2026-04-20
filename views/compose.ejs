@@ -1,0 +1,35 @@
+<%- include("partials/header.ejs") %> >
+<h1>Compose</h1>
+<form action="/compose" method="post">
+  <label class="form-label" for="postTitle">Title</label>
+  <input class="form-control mb-3" type="text" name="postTitle" />
+  <label class="form-label" for="postContent">Content</label>
+  <textarea
+    rows="5"
+    class="form-control mb-3"
+    name="postContent"
+    id="postContent"
+  ></textarea>
+  <button class="btn btn-primary" type="submit" name="button">Publish</button>
+
+  <!-- <div class="mb-3">
+    <label for="formGroupExampleInput" class="form-label">Example label</label>
+    <input
+      type="text"
+      class="form-control"
+      id="formGroupExampleInput"
+      placeholder="Example input placeholder"
+    />
+  </div>
+  <div class="mb-3">
+    <label for="formGroupExampleInput2" class="form-label">Another label</label>
+    <input
+      type="text"
+      class="form-control"
+      id="formGroupExampleInput2"
+      placeholder="Another input placeholder"
+    />
+  </div> -->
+</form>
+
+<%- include("partials/footer.ejs") %>
